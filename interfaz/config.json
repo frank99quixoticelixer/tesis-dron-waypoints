@@ -1,0 +1,30 @@
+{
+  "csv_path": "data/mission.csv",
+  "server_host": "127.0.0.1",
+  "server_port": 8000,
+  "fallback_origin": {
+    "latitude": 20.5888,
+    "longitude": -100.3899,
+    "altitude_m": 1900.0
+  },
+  "coordinate_frame": "ENU",
+  "euler_units": "auto",
+  "columns": {
+    "time": "auto",
+    "x": "auto",
+    "y": "auto",
+    "z": "auto",
+    "roll": "auto",
+    "pitch": "auto",
+    "yaw": "auto"
+  },
+  "max_points": 10000,
+  "visual": {
+    "altitude_scale": 10.0,
+    "drone_scale": 2.2,
+    "map_zoom": 17,
+    "map_tiles_radius": 2,
+    "add_ground_takeoff": true,
+    "takeoff_seconds": 2.0
+  }
+}

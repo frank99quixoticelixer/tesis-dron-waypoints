@@ -1,0 +1,34 @@
+html, body { margin:0; width:100%; height:100%; overflow:hidden; background:#07111f; font-family:Arial, Helvetica, sans-serif; }
+#threeCanvas { display:block; position:fixed; inset:0; z-index:1; }
+#ui { position:absolute; left:18px; top:18px; z-index:20; width:340px; color:white; background:rgba(7,16,28,.86); backdrop-filter: blur(5px); border:1px solid rgba(255,255,255,.1); border-radius:14px; padding:16px; box-shadow:0 12px 35px rgba(0,0,0,.45); }
+h1 { margin:0 0 4px; font-size:24px; }
+p { margin:0 0 14px; color:#c9d7e8; }
+.row { display:flex; gap:8px; margin:8px 0; flex-wrap:wrap; }
+button { border:0; background:#1976d2; color:#fff; font-weight:700; padding:10px 12px; border-radius:8px; cursor:pointer; }
+button:hover { background:#2d8df0; }
+label { display:block; margin-top:14px; font-size:12px; color:#c7d2de; font-weight:700; }
+select { width:100%; margin-top:6px; padding:10px; border-radius:8px; background:#25384f; color:white; border:0; font-weight:700; }
+.speed { display:flex; align-items:center; gap:10px; }
+.speed input { flex:1; }
+.gridInfo { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:16px; }
+.gridInfo div { background:rgba(255,255,255,.08); border-radius:9px; padding:9px; }
+.gridInfo span { display:block; color:#7fc7ff; font-size:12px; font-weight:700; }
+.gridInfo b { font-size:14px; }
+small { display:block; margin-top:14px; line-height:1.35; color:#e5edf7; }
+#loading { position:absolute; right:20px; top:20px; color:#fff; background:rgba(0,0,0,.55); padding:10px 14px; border-radius:8px; z-index:9; }
+@media (max-width:700px){ #ui{width:calc(100% - 70px); max-height:70vh; overflow:auto;} }
+
+#map2d { position:fixed; inset:0; z-index:0; display:none; background:#111; width:100vw; height:100vh; }
+body.view2d #threeCanvas { display:none !important; pointer-events:none; }
+body.view2d #map2d { display:block; z-index:2; }
+body.view2d #ui { z-index:20; }
+.leaflet-control-container { font-family:Arial, Helvetica, sans-serif; }
+.drone2d { font-size:28px; filter: drop-shadow(0 2px 3px rgba(0,0,0,.7)); transform-origin:center; }
+.smallPoint { width:8px; height:8px; border-radius:50%; border:2px solid #fff; box-shadow:0 0 4px rgba(0,0,0,.8); }
+.smallStart { background:#00ff55; }
+.smallEnd { background:#ff2222; }
+button.active { background:#2d8df0; box-shadow:0 0 0 2px rgba(255,255,255,.18) inset; }
+
+.leaflet-container { background:#111; }
+.leaflet-pane, .leaflet-map-pane { width:100%; height:100%; }
+body.view2d #loading { z-index:30; }
