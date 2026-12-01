@@ -1,0 +1,39 @@
+# MATLAB / Simulink
+slprj/
+*.slxc
+*.slx.autosave
+*.slx.bak
+*.slx.original
+*.asv
+*.mexw64
+*_grt_rtw/*.obj
+*.obj
+*.rsp
+*.tmw
+*.dmr
+
+# Compilados
+*.exe
+*.o
+*.a
+*.lib
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
+
+# Corridas intermedias
+sim_*.csv
+output.csv
+pipeline.log
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
