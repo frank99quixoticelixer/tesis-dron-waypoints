@@ -37,7 +37,7 @@ El proyecto integra un modelo dinámico no lineal de seis grados de libertad (6D
 | [`codigo_c/`](codigo_c) | Código C generado por Simulink Coder (GRT). `control_f3_grt/` corresponde a `CONTROL_F3`; `modelo_simu_grt/` a `modelo_simu`, e incluye el `main.c` modificado con los sockets UDP. |
 | [`interfaz/`](interfaz) | Interfaz de escritorio en Python (Tkinter), visor web 3D (Flask + JavaScript) y scripts para empaquetar con PyInstaller. |
 | [`validacion/`](validacion) | Modelo y scripts de MATLAB que comparan el 6DOF propio contra el bloque *6DOF (Euler Angles)* del Aerospace Toolbox, con resultados en CSV y gráficas. |
-| [`docs/`](docs) | [Descripción del modelo 6DOF](docs/dinamica_6dof.md) (ecuaciones y código), capturas de Simulink y diagramas del sistema. |
+| [`docs/`](docs) | [Modelo 6DOF](docs/dinamica_6dof.md) (ecuaciones y código), [lazo de control y retroalimentación](docs/lazo_de_control.md) (cascada por eje, ganancias, señales de retorno), capturas de Simulink y diagramas del sistema. |
 
 ## Requisitos
 

@@ -180,14 +180,14 @@ end
 Para evitar deriva numérica y discontinuidades, los ángulos de Euler se llevan al intervalo [−π, π] después de integrar los estados:
 
 $$
-\mathbf{e} = \arctan\!\left(\frac{\sin(\mathbf{e})}{\cos(\mathbf{e})}\right)
+\mathbf{e} = \operatorname{atan2}\!\left(\sin(\mathbf{e}),\, \cos(\mathbf{e})\right)
 $$
 
 Esto mantiene la orientación acotada y bien definida en simulaciones largas.
 
 ## Integración en el lazo de control
 
-El bloque 6DOF se cierra con el controlador en cascada y el bloque de fuerza y entorno. El controlador recibe el error de posición XYZ, las velocidades VXYZ, los ángulos de Euler y el error de guiñada, y entrega el empuje y los momentos en el cuerpo. El bloque *Force and Environment* convierte el empuje y la orientación en la fuerza `F` en el marco del cuerpo.
+El detalle del lazo cerrado, con ganancias y retroalimentación, está en [lazo_de_control.md](lazo_de_control.md). El bloque 6DOF se cierra con el controlador en cascada y el bloque de fuerza y entorno. El controlador recibe el error de posición XYZ, las velocidades VXYZ, los ángulos de Euler y el error de guiñada, y entrega el empuje y los momentos en el cuerpo. El bloque *Force and Environment* convierte el empuje y la orientación en la fuerza `F` en el marco del cuerpo.
 
 | Controlador | Fuerza y entorno |
 |---|---|
