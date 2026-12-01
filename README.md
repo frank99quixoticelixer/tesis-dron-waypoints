@@ -95,6 +95,10 @@ La carpeta [`validacion/`](validacion) contiene el modelo `validacion.slx`, que 
 
 Resultados: [`validacion_test_results.csv`](validacion/validacion_test_results.csv), [`validacion_resultados.csv`](validacion/validacion_resultados.csv) y las gráficas de [`validacion/graficas/`](validacion/graficas).
 
+## Licencia
+
+Distribuido bajo la licencia MIT. Ver [LICENSE](LICENSE). Se puede usar, modificar y distribuir el código conservando el aviso de derechos de autor.
+
 ## Notas
 
 - Los archivos de `codigo_c/` son salida de Simulink Coder (R2025b). Para cambios en el control o la dinámica, editar el modelo y regenerar; el único archivo escrito a mano es `modelo_simu_grt/main.c`.
